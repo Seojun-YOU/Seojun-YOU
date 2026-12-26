@@ -1,63 +1,57 @@
-# 👋 Hi, I'm Seojun YOU
-## 💫 About Me:
-🎓 Interested in **Mathematics, Scientific Computing, and Programming**
+# Seojun (Danny) You
 
-🧠 Focused on exploring the realm of mathematics and artificial intelligence
+**Applied Mathematics with an Extended Major in AI at HKUST**, graduating December 2027.
 
----
-## 📐 Mathematics
-### Core Analysis & Calculus
-- 📘 **Calculus II**
-- 📘 **Multivariable Calculus**
-- 📗 **Mathematical Analysis**
-- 📙 **Real Analysis**
+I like the less glamorous half of machine learning: cleaning the data, checking the labels, and making sure what a system shows matches what the data says. I'm looking for **research assistant and internship roles in data and machine learning**.
 
-### Linear Algebra & Computation
-- 📐 **Linear Algebra**
-- 🧮 **Matrix Computation**
-- 💻 **Numerical Analysis**
+[**Portfolio**](https://seojun-you.github.io/Personal-Portfolio/) (in Korean) · [**LinkedIn**](https://www.linkedin.com/in/seojun-you-b03016393/) · [**Email**](mailto:dannyy135@gmail.com)
 
-### Probability & Statistics
-- 🎲 **Probability**
-- 📊 **Applied Statistics**
+## Selected projects
 
-### Foundations & Discrete Math
-- 🧠 **Foundations of Mathematics**
-- 🔢 **Discrete Structures**
----
-## 💻 Programming
-### Languages
-- [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-- [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://en.cppreference.com/)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nvidia-ai-campus-marketing-memes.vercel.app/"><img src="images/meme.jpg" alt="Meme Lifespan Lab web service" width="100%"></a>
+      <h3>Meme Lifespan Lab</h3>
+      <p>Reads a meme's search curve to judge whether it is rising or fading. <b>87.95%</b> accuracy near the peak, against a 73.40% baseline. In a team of four, I handled data preprocessing, peak-label review and service validation.</p>
+      <p><em>Python · LightGBM · scikit-learn · FastAPI · React</em></p>
+      <p><a href="https://nvidia-ai-campus-marketing-memes.vercel.app/">Open the demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Seojun-YOU/YouthRadar"><img src="images/youthradar.jpg" alt="YouthRadar web app" width="100%"></a>
+      <h3>YouthRadar</h3>
+      <p>Finds Korean youth support policies you can apply for, and shows the reasons and the documents you need. Eligibility is decided by explicit rules, not by AI. Planned, built and tested on my own.</p>
+      <p><em>React · TypeScript · Node.js · public data APIs</em></p>
+      <p><a href="https://github.com/Seojun-YOU/YouthRadar">See the code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://seojun-you.github.io/Personal-Portfolio/games/cala-citra/"><img src="images/cala-citra.jpg" alt="Terraced citrus groves above a workshop, a stall and a pier in Cala Citra" width="100%"></a>
+      <h3>Cala Citra</h3>
+      <p>A 3D game about a citrus farm that starts with one lemon and ends with a hillside that runs itself. Every shape and sound is made by code, and <b>289 automated tests</b> check it from the first lemon to the ending.</p>
+      <p><em>TypeScript · Three.js · Rapier · Preact</em></p>
+      <p><a href="https://seojun-you.github.io/Personal-Portfolio/games/cala-citra/">Play in the browser</a> (keyboard and mouse)</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://seojun-you.github.io/Personal-Portfolio/games/twelve-past-one/"><img src="images/twelve-past-one.jpg" alt="A draped figure in the corner of a dark workshop in Twelve Past One" width="100%"></a>
+      <h3>Twelve Past One</h3>
+      <p>A 3D horror escape room where the model on the table is the room you are locked in: move something in one and it moves in the other. <b>156 automated tests</b>, which also check that there are no dead ends.</p>
+      <p><em>JavaScript · Three.js · Web Audio</em></p>
+      <p><a href="https://seojun-you.github.io/Personal-Portfolio/games/twelve-past-one/">Play in the browser</a> (sudden sounds)</p>
+    </td>
+  </tr>
+</table>
 
-### Focus Areas
-- ⚙️ Scientific & numerical computing
-- 📈 Algorithmic problem solving
-- 🧩 Math-oriented programming
----
-## 🔍 Interests & Direction
-- Bridging **theoretical mathematics** with **computational implementation**
-- Numerical linear algebra & matrix algorithms
-- Probability-driven modeling
-- Performance-aware C++ implementations
-- Python for prototyping, analysis, and visualization
----
-## 📫 Contact
-- GitHub: **Seojun-YOU**
-- Email: *dannyy135@gmail.com*
----
-  *“Mathematics is not about numbers, equations, or algorithms — it is about understanding.”*
+More projects and games are on [my portfolio](https://seojun-you.github.io/Personal-Portfolio/).
 
+## Now
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/dannyy_0422/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/seojun-you-b03016393/) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/20483397) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dannyy135@gmail.com) 
+- Training as an AI core engineer (AI agents) at **NVIDIA AI Campus**, October 2026 to April 2027
+- Comparing a basic CNN, ResNet-18, ResNet-34 and a Vision Transformer on **Korean handwriting recognition** (in progress)
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=flat&logo=r&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Seojun-YOU&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Seojun-YOU&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Seojun-YOU&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Tools and background
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+- **Data and ML:** Python, PyTorch, scikit-learn, LightGBM, pandas, NumPy, OpenCV
+- **Building:** C++, TypeScript, JavaScript, React, Three.js
+- **Mathematics:** real analysis, linear algebra, matrix computation, numerical analysis, probability, statistics
