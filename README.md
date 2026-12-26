@@ -4,15 +4,15 @@
 
 I like the less glamorous half of machine learning: cleaning the data, checking the labels, and making sure what a system shows matches what the data says. I'm looking for **research assistant and internship roles in data and machine learning**.
 
-[**Portfolio**](https://seojun-you.github.io/Personal-Portfolio/) (in Korean) · [**LinkedIn**](https://www.linkedin.com/in/seojun-you-b03016393/) · [**Email**](mailto:dannyy135@gmail.com)
+[**Portfolio**](https://seojun-you.github.io/Personal-Portfolio/?lang=en) · [**LinkedIn**](https://www.linkedin.com/in/seojun-you-b03016393/) · [**Email**](mailto:dannyy135@gmail.com)
 
 ## Selected projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://nvidia-ai-campus-marketing-memes.vercel.app/"><img src="images/meme.jpg" alt="Meme Lifespan Lab web service" width="100%"></a>
-      <h3>Meme Lifespan Lab</h3>
+      <a href="https://nvidia-ai-campus-marketing-memes.vercel.app/"><img src="images/meme.jpg" alt="Meme Lifespan Station web service" width="100%"></a>
+      <h3>Meme Lifespan Station</h3>
       <p>Reads a meme's search curve to judge whether it is rising or fading. <b>87.95%</b> accuracy near the peak, against a 73.40% baseline. In a team of four, I handled data preprocessing, peak-label review and service validation.</p>
       <p><em>Python · LightGBM · scikit-learn · FastAPI · React</em></p>
       <p><a href="https://nvidia-ai-campus-marketing-memes.vercel.app/">Open the demo</a></p>
@@ -43,7 +43,7 @@ I like the less glamorous half of machine learning: cleaning the data, checking 
   </tr>
 </table>
 
-More projects and games are on [my portfolio](https://seojun-you.github.io/Personal-Portfolio/).
+More projects and games are on [my portfolio](https://seojun-you.github.io/Personal-Portfolio/?lang=en).
 
 ## Now
 
